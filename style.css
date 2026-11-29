@@ -186,6 +186,8 @@ body {
   align-items: center;
   gap: 12px;
   text-decoration: none;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .logo-kanji {
@@ -202,6 +204,14 @@ body {
   border-radius: 9px;
   border: 1.5px solid rgba(197, 160, 89, 0.75);
   box-shadow: 0 4px 14px rgba(17, 21, 24, 0.25), inset 0 0 8px rgba(197, 160, 89, 0.18);
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: max-content;
 }
 
 .brand-name {
@@ -210,6 +220,9 @@ body {
   font-weight: 800;
   letter-spacing: 2px;
   color: var(--primary-dark);
+  white-space: nowrap;
+  display: inline-block;
+  line-height: 1.15;
 }
 
 .brand-accent {
@@ -222,12 +235,13 @@ body {
   letter-spacing: 2px;
   color: var(--text-muted);
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .main-nav ul {
   display: flex;
   list-style: none;
-  gap: 32px;
+  gap: 22px;
 }
 
 .main-nav a {
@@ -1670,23 +1684,43 @@ body {
    iPad Pro / iPad Air / iPad Mini & iPhone Responsive Alignment System
    ========================================================================== */
 
-/* 1. iPad Pro 11" / 12.9" & Landscape Tablets (max-width: 1180px) */
-@media (max-width: 1180px) {
-  .container {
-    padding-left: max(24px, env(safe-area-inset-left));
-    padding-right: max(24px, env(safe-area-inset-right));
+/* 1. Desktop & iPad Pro (max-width: 1200px) */
+@media (max-width: 1200px) {
+  .brand-name {
+    font-size: 1.4rem;
+    letter-spacing: 1.5px;
   }
-
+  
   .main-nav ul {
-    gap: 18px;
+    gap: 16px;
   }
-
+  
   .main-nav a {
     font-size: 0.85rem;
   }
+  
+  .search-box input {
+    width: 110px;
+  }
+}
+
+/* 1b. iPad Pro 11" / 12.9" & Landscape Tablets (max-width: 1180px) */
+@media (max-width: 1180px) {
+  .container {
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+
+  .main-nav ul {
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 0.82rem;
+  }
 
   .search-box input {
-    width: 130px;
+    width: 100px;
   }
 
   .hero-container {
@@ -1892,28 +1926,37 @@ body {
   /* Header Bar on iPhone */
   .header-inner {
     height: 64px;
-    gap: 8px;
+    gap: 10px;
   }
 
   .logo a {
     gap: 8px;
-  }
-
-  .logo-kanji {
-    width: 34px;
-    height: 34px;
-    font-size: 0.92rem;
     flex-shrink: 0;
   }
 
+  .logo-kanji {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+
+  .logo-kanji svg {
+    width: 24px;
+    height: 24px;
+  }
+
   .brand-name {
-    font-size: 1.18rem;
-    letter-spacing: 1px;
+    font-size: clamp(1.1rem, 4.2vw, 1.35rem);
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+    line-height: 1.1;
   }
 
   .brand-tagline {
-    font-size: 0.55rem;
-    letter-spacing: 1.2px;
+    font-size: 0.52rem;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
   }
 
   .search-box {
@@ -1922,10 +1965,11 @@ body {
 
   .header-actions {
     gap: 8px;
+    flex-shrink: 0;
   }
 
   .cart-btn {
-    padding: 6px 12px;
+    padding: 6px 10px;
   }
 
   /* Hero Section on iPhone */
