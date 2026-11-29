@@ -1,22 +1,27 @@
-/* HOTAK1.COM - World-Class Oriental Heritage Theme with High-Conversion Marketing */
+/* CASA CELADON - European Haute Antiquities & Oriental Heritage Theme */
 :root {
-  --primary-dark: #111518;
-  --surface-dark: #192024;
-  --bg-sand: #faf7f2;
+  --primary-dark: #0f1316;
+  --surface-dark: #181d22;
+  --bg-sand: #fbf9f5;
   --bg-card: #ffffff;
   --gold: #c5a059;
-  --gold-dark: #a17d36;
+  --gold-dark: #8c6a23;
   --gold-light: #f5eedf;
-  --cinnabar: #b8382c;
-  --text-main: #1f2937;
-  --text-muted: #6b7280;
+  --gold-border: rgba(197, 160, 89, 0.4);
+  --gold-glow: rgba(197, 160, 89, 0.15);
+  --accent-noir: #222930;
+  --text-main: #141a1f;
+  --text-secondary: #2d3748;
+  --text-muted: #525d6b;
+  --text-light: #f3f4f6;
   --border-subtle: #e8e2d5;
+  --border-dark: #2c353d;
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 18px;
-  --shadow-warm: 0 10px 30px -5px rgba(28, 34, 38, 0.08);
-  --shadow-lg: 0 20px 40px -10px rgba(18, 22, 25, 0.16);
-  --font-serif: 'Cinzel', 'Noto Serif TC', 'Noto Serif SC', serif;
+  --shadow-warm: 0 10px 30px -5px rgba(20, 25, 29, 0.07);
+  --shadow-lg: 0 20px 40px -10px rgba(15, 19, 22, 0.16);
+  --font-serif: 'Cinzel', 'Cormorant Garamond', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -45,14 +50,14 @@ body {
   padding: 0 24px;
 }
 
-/* 營銷倒數條 (Flash Marketing Bar) */
+/* 營銷倒數條 (Flash Marketing Bar - Luxury European Salon Edition) */
 .marketing-urgency-bar {
-  background: linear-gradient(90deg, #7f1d1d 0%, #991b1b 50%, #7f1d1d 100%);
-  color: #ffffff;
+  background: linear-gradient(90deg, #141a1f 0%, #1c242b 50%, #141a1f 100%);
+  color: #f3f4f6;
   padding: 8px 0;
   font-size: 0.82rem;
   font-weight: 600;
-  border-bottom: 1px solid rgba(255,255,255,0.15);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.3);
 }
 
 .urgency-inner {
@@ -64,14 +69,15 @@ body {
 }
 
 .flash-badge {
-  background: #facc15;
-  color: #7f1d1d;
+  background: var(--gold);
+  color: #0f1316;
   font-size: 0.72rem;
   font-weight: 800;
-  padding: 2px 7px;
+  padding: 3px 8px;
   border-radius: 4px;
   margin-right: 8px;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
 }
 
 .urgency-timer {
@@ -83,11 +89,13 @@ body {
 }
 
 .time-box {
-  background: rgba(0, 0, 0, 0.4);
-  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  padding: 2px 7px;
   border-radius: 4px;
   font-variant-numeric: tabular-nums;
-  color: #fef08a;
+  color: #fbe6af;
+  font-weight: 800;
 }
 
 /* 頂部通知條 */
@@ -406,11 +414,12 @@ body {
 }
 
 .seal-icon {
-  background: var(--cinnabar);
-  color: #fff;
-  border-radius: 2px;
-  padding: 0 4px;
-  font-size: 0.7rem;
+  background: var(--gold);
+  color: #0f1316;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 0.68rem;
+  font-weight: 800;
 }
 
 .hero-title {
@@ -488,25 +497,29 @@ body {
   position: absolute;
   top: 16px;
   left: 16px;
-  background: var(--cinnabar);
-  color: #ffffff;
+  background: var(--surface-dark);
+  color: var(--gold);
+  border: 1px solid rgba(197, 160, 89, 0.4);
   font-size: 0.7rem;
   font-weight: 700;
+  letter-spacing: 0.8px;
   padding: 4px 10px;
   border-radius: 4px;
   z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 .live-viewers-tag {
   position: absolute;
   top: 16px;
   right: 16px;
-  background: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(4px);
-  color: #fef08a;
+  background: rgba(15, 19, 22, 0.82);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  color: #fbe6af;
   font-size: 0.72rem;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 4px 11px;
   border-radius: 20px;
   z-index: 2;
 }
@@ -554,24 +567,24 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  color: #dc2626;
+  color: var(--gold-dark);
   margin-bottom: 14px;
 }
 
 .pulse-dot {
   width: 8px;
   height: 8px;
-  background: #dc2626;
+  background: var(--gold);
   border-radius: 50%;
   animation: pulseAnim 1.5s infinite;
 }
 
 @keyframes pulseAnim {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7); }
-  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(220, 38, 38, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.7); }
+  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(197, 160, 89, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
 }
 
 .masterpiece-price-row {
@@ -632,9 +645,9 @@ body {
   line-height: 1.5;
 }
 
-/* 歐洲主流支付條 */
+/* 歐洲主流支付條 (Strictly PayPal & Stripe - Unified Luxury Styling) */
 .payment-trust-strip {
-  background: #f0ebe1;
+  background: #f4f0e8;
   padding: 16px 0;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -648,9 +661,10 @@ body {
 }
 
 .pay-strip-title {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 700;
   color: var(--primary-dark);
+  letter-spacing: 0.3px;
 }
 
 .pay-logos {
@@ -662,20 +676,38 @@ body {
 
 .pay-badge {
   background: #ffffff;
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: 4px;
-  font-size: 0.78rem;
-  font-weight: 800;
-  color: #374151;
-  border: 1px solid #dcd5c7;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  border: 1px solid var(--border-subtle);
   display: inline-flex;
   align-items: center;
+  letter-spacing: 0.4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
-.pay-badge.paypal { color: #003087; }
-.pay-badge.klarna { color: #ffb3c7; background: #000; }
-.pay-badge.ideal { color: #cc0066; }
-.pay-badge.bancontact { color: #004b97; }
+.pay-badge.paypal { 
+  color: #003087; 
+  border-color: #c2d1e8;
+  font-weight: 800;
+}
+
+.pay-badge.stripe {
+  color: #635bff;
+  border-color: #cfccfb;
+  font-weight: 800;
+}
+
+.pay-badge.card {
+  color: var(--text-secondary);
+}
+
+.pay-badge.applepay {
+  color: #000000;
+  font-weight: 800;
+}
 
 /* 商品目錄 Catalog */
 .collection-section {
@@ -1326,10 +1358,16 @@ body {
 .cart-item-remove {
   background: none;
   border: none;
-  color: var(--cinnabar);
-  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
   cursor: pointer;
   margin-left: auto;
+  text-decoration: underline;
+  transition: var(--transition);
+}
+
+.cart-item-remove:hover {
+  color: var(--primary-dark);
 }
 
 .cart-footer {
@@ -1352,11 +1390,13 @@ body {
 
 .cart-shipping-tip {
   font-size: 0.82rem;
-  color: #065f46;
-  background: #d1fae5;
+  color: var(--primary-dark);
+  background: #f4efe4;
+  border: 1px solid var(--border-subtle);
   padding: 8px 12px;
   border-radius: 6px;
   margin-bottom: 12px;
+  font-weight: 600;
 }
 
 /* Modal 結帳 */
@@ -1432,8 +1472,9 @@ body {
 }
 
 .tax-note {
-  font-size: 0.78rem;
-  color: #059669;
+  font-size: 0.8rem;
+  color: var(--gold-dark);
+  font-weight: 600;
   margin-top: 6px;
 }
 

@@ -877,16 +877,16 @@ document.addEventListener('DOMContentLoaded', () => {
       if (code === 'CELADON15') {
         activeCoupon = { code: 'CELADON15', type: 'percent', value: 0.15 };
         couponAppliedMsg.textContent = '✓ 15% Collector Privilege [CELADON15] applied!';
-        couponAppliedMsg.style.color = '#059669';
+        couponAppliedMsg.style.color = '#8c6a23';
         updateCartUI();
       } else if (code === 'CELADON20') {
         activeCoupon = { code: 'CELADON20', type: 'fixedEUR', value: 20 };
         couponAppliedMsg.textContent = '✓ €20 Salon Privilege [CELADON20] applied!';
-        couponAppliedMsg.style.color = '#059669';
+        couponAppliedMsg.style.color = '#8c6a23';
         updateCartUI();
       } else {
         couponAppliedMsg.textContent = 'Invalid privilege code. Try CELADON15';
-        couponAppliedMsg.style.color = '#dc2626';
+        couponAppliedMsg.style.color = '#8c6a23';
       }
     });
   }
