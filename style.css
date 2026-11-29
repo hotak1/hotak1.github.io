@@ -1719,61 +1719,33 @@ body {
    iPad Pro / iPad Air / iPad Mini & iPhone Responsive Alignment System
    ========================================================================== */
 
-/* 1. Desktop & iPad Pro (max-width: 1200px) */
-@media (max-width: 1200px) {
+/* 1. Desktop & Wide Screens */
+@media (max-width: 1250px) {
   .brand-name {
-    font-size: 1.4rem;
-    letter-spacing: 1.5px;
+    font-size: 1.35rem;
+    letter-spacing: 1px;
+  }
+  
+  .brand-tagline {
+    font-size: 0.52rem;
+    letter-spacing: 1px;
   }
   
   .main-nav ul {
-    gap: 16px;
+    gap: 12px;
   }
   
-  .main-nav a {
-    font-size: 0.85rem;
-  }
-  
-  .search-box input {
-    width: 110px;
-  }
-}
-
-/* 1b. iPad Pro 11" / 12.9" & Landscape Tablets (max-width: 1180px) */
-@media (max-width: 1180px) {
-  .container {
-    padding-left: max(20px, env(safe-area-inset-left));
-    padding-right: max(20px, env(safe-area-inset-right));
-  }
-
-  .main-nav ul {
-    gap: 14px;
-  }
-
   .main-nav a {
     font-size: 0.82rem;
   }
-
+  
   .search-box input {
-    width: 100px;
-  }
-
-  .hero-container {
-    gap: 36px;
-  }
-
-  .hero-title {
-    font-size: 2.65rem;
-  }
-
-  .products-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    width: 90px;
   }
 }
 
-/* 2. iPad Air / iPad Mini Portrait & Standard Tablets (max-width: 992px) */
-@media (max-width: 992px) {
+/* 2. Switch to Mobile Drawer Navigation at 1080px to prevent any overlapping on iPad / small laptop */
+@media (max-width: 1080px) {
   .header-inner {
     min-height: 72px;
     height: auto;
@@ -1815,7 +1787,10 @@ body {
     padding: 6px 12px;
     display: block;
   }
+}
 
+/* 2b. iPad Air / iPad Mini & Standard Tablets */
+@media (max-width: 992px) {
   .urgency-inner {
     justify-content: center;
     text-align: center;
