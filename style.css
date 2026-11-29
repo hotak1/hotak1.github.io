@@ -50,60 +50,12 @@ body {
   padding: 0 24px;
 }
 
-/* 營銷倒數條 (Flash Marketing Bar - Luxury European Salon Edition) */
-.marketing-urgency-bar {
-  background: linear-gradient(90deg, #141a1f 0%, #1c242b 50%, #141a1f 100%);
-  color: #f3f4f6;
-  padding: 8px 0;
-  font-size: 0.82rem;
-  font-weight: 600;
-  border-bottom: 1px solid rgba(197, 160, 89, 0.3);
-}
-
-.urgency-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.flash-badge {
-  background: var(--gold);
-  color: #0f1316;
-  font-size: 0.72rem;
-  font-weight: 800;
-  padding: 3px 8px;
-  border-radius: 4px;
-  margin-right: 8px;
-  letter-spacing: 0.8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
-}
-
-.urgency-timer {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.time-box {
-  background: rgba(0, 0, 0, 0.5);
-  border: 1px solid rgba(197, 160, 89, 0.4);
-  padding: 2px 7px;
-  border-radius: 4px;
-  font-variant-numeric: tabular-nums;
-  color: #fbe6af;
-  font-weight: 800;
-}
-
-/* 頂部通知條 */
+/* 頂部通知條 (Clean Top Announcement) */
 .top-announcement {
   background: var(--primary-dark);
   color: #f3f4f6;
   font-size: 0.82rem;
-  padding: 9px 0;
+  padding: 10px 0;
   border-bottom: 1px solid rgba(197, 160, 89, 0.25);
 }
 
@@ -163,23 +115,22 @@ body {
   color: var(--gold);
 }
 
-/* 導航欄 Header */
+/* 導航欄 Header (Clean European Minimalist Gallery) */
 .site-header {
-  background: rgba(255, 255, 255, 0.98);
-  backdrop-filter: blur(14px);
+  background: #ffffff;
   position: sticky;
   top: 0;
   z-index: 100;
   border-bottom: 1px solid var(--border-subtle);
-  box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.04);
 }
 
 .header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 80px;
-  padding: 10px 0;
+  min-height: 84px;
+  padding: 12px 0;
 }
 
 .logo {
@@ -187,63 +138,54 @@ body {
   align-items: center;
 }
 
-.logo a {
+.brand-link {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
-.logo-kanji {
-  background: linear-gradient(135deg, #1b2026 0%, #0d1013 100%);
-  color: var(--gold);
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 700;
+.cc-luxury-emblem {
+  background: #0f1316;
   width: 44px;
   height: 44px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9px;
-  border: 1.5px solid rgba(197, 160, 89, 0.75);
-  box-shadow: 0 4px 14px rgba(17, 21, 24, 0.25), inset 0 0 8px rgba(197, 160, 89, 0.18);
+  border-radius: 8px;
+  border: 1px solid rgba(197, 160, 89, 0.6);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   flex-shrink: 0;
 }
 
-.logo-text {
+.brand-title-wrap {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  line-height: 1.2;
 }
 
 .brand-name {
   font-family: var(--font-serif);
   font-size: 1.55rem;
   font-weight: 800;
-  letter-spacing: 2px;
-  color: var(--primary-dark);
+  letter-spacing: 2.5px;
+  color: #0f1316;
   white-space: nowrap;
   line-height: 1.15;
   margin: 0;
   padding: 0;
 }
 
-.brand-accent {
-  color: var(--gold);
-}
-
 .brand-tagline {
   display: block;
-  font-size: 0.65rem;
+  font-size: 0.62rem;
   letter-spacing: 2px;
-  color: var(--text-muted);
+  color: #6b7280;
   font-weight: 600;
   white-space: nowrap;
   margin-top: 3px;
-  line-height: 1.2;
+  line-height: 1.1;
 }
 
 .main-nav ul {
@@ -1894,21 +1836,6 @@ body {
     padding-right: max(16px, env(safe-area-inset-right));
   }
 
-  /* Flash Urgency Bar neatly stacked */
-  .marketing-urgency-bar {
-    padding: 8px 0;
-    font-size: 0.75rem;
-  }
-
-  .urgency-inner {
-    flex-direction: column;
-    gap: 5px;
-  }
-
-  .urgency-claimed {
-    display: none;
-  }
-
   /* Top Announcement & Currency/Language Controls perfectly aligned */
   .top-announcement {
     padding: 8px 0;
@@ -1935,45 +1862,45 @@ body {
 
   /* Header Bar on iPhone */
   .header-inner {
-    min-height: 68px;
+    min-height: 72px;
     height: auto;
     padding: 10px 0;
+    gap: 12px;
+  }
+
+  .brand-link {
     gap: 10px;
-  }
-
-  .logo a {
-    gap: 8px;
     flex-shrink: 0;
   }
 
-  .logo-kanji {
-    width: 34px;
-    height: 34px;
-    font-size: 0.9rem;
+  .cc-luxury-emblem {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
     flex-shrink: 0;
   }
 
-  .logo-kanji svg {
-    width: 24px;
-    height: 24px;
+  .cc-luxury-emblem svg {
+    width: 26px;
+    height: 26px;
   }
 
-  .logo-text {
+  .brand-title-wrap {
     display: flex;
     flex-direction: column;
     justify-content: center;
   }
 
   .brand-name {
-    font-size: clamp(1.05rem, 4vw, 1.25rem);
-    letter-spacing: 0.8px;
+    font-size: clamp(1.1rem, 4.4vw, 1.35rem);
+    letter-spacing: 1.2px;
     white-space: nowrap;
     line-height: 1.15;
     margin: 0;
   }
 
   .brand-tagline {
-    font-size: 0.5rem;
+    font-size: 0.52rem;
     letter-spacing: 0.8px;
     white-space: nowrap;
     margin-top: 2px;
