@@ -522,15 +522,18 @@ body {
   transition: var(--transition);
 }
 
-.masterpiece-card:hover {
-  transform: translateY(-5px);
+.masterpiece-header-tags {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: #141a18;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
 }
 
 .masterpiece-badge {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  background: var(--surface-dark);
+  background: rgba(197, 160, 89, 0.15);
   color: var(--gold);
   border: 1px solid rgba(197, 160, 89, 0.4);
   font-size: 0.7rem;
@@ -538,23 +541,18 @@ body {
   letter-spacing: 0.8px;
   padding: 4px 10px;
   border-radius: 4px;
-  z-index: 2;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
 }
 
 .live-viewers-tag {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  background: rgba(15, 19, 22, 0.82);
-  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(197, 160, 89, 0.3);
   color: #fbe6af;
   font-size: 0.72rem;
   font-weight: 700;
   padding: 4px 11px;
   border-radius: 20px;
-  z-index: 2;
+  white-space: nowrap;
 }
 
 .showcase-img {
@@ -2068,21 +2066,21 @@ body {
     padding: 10px 14px;
   }
 
-  /* Showcase Card on iPhone - prevent badge overlap */
+  /* Showcase Card on iPhone */
+  .masterpiece-header-tags {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
   .masterpiece-badge {
-    top: 12px;
-    left: 12px;
     font-size: 0.65rem;
-    padding: 4px 8px;
+    padding: 3px 8px;
   }
 
   .live-viewers-tag {
-    top: auto;
-    bottom: 12px;
-    right: 12px;
-    left: 12px;
-    text-align: center;
-    font-size: 0.7rem;
+    font-size: 0.65rem;
+    padding: 3px 8px;
   }
 
   .showcase-img {
