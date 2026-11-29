@@ -824,21 +824,25 @@ document.addEventListener('DOMContentLoaded', () => {
   startCountdown();
   startSalesPopup();
 
-  currencySelect.addEventListener('change', (e) => {
-    currentCurrency = e.target.value;
-    renderProducts(PRODUCTS);
-    updateCartUI();
-    showToast(`Currency switched to ${currentCurrency}`);
-  });
-
-  langButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const selected = btn.getAttribute('data-lang');
-      applyLanguage(selected);
-      const langNames = { en: 'English', fr: 'Français', nl: 'Nederlands', de: 'Deutsch' };
-      showToast(`Language: ${langNames[selected] || selected.toUpperCase()}`);
+  if (currencySelect) {
+    currencySelect.addEventListener('change', (e) => {
+      currentCurrency = e.target.value;
+      renderProducts(PRODUCTS);
+      updateCartUI();
+      showToast(`Currency switched to ${currentCurrency}`);
     });
-  });
+  }
+
+  if (langButtons && langButtons.length > 0) {
+    langButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-lang');
+        applyLanguage(selected);
+        const langNames = { en: 'English', fr: 'Français', nl: 'Nederlands', de: 'Deutsch' };
+        showToast(`Language: ${langNames[selected] || selected.toUpperCase()}`);
+      });
+    });
+  }
 
   openCartBtn.addEventListener('click', openCart);
   closeCartBtn.addEventListener('click', closeCart);
