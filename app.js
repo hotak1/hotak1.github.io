@@ -10,13 +10,11 @@ const SITE_CONFIG = {
 };
 
 const CURRENCY_RATES = {
-  EUR: { symbol: '€', rate: 1.0, threshold: 80 },
-  GBP: { symbol: '£', rate: 0.85, threshold: 70 },
-  CHF: { symbol: 'CHF ', rate: 0.94, threshold: 75 },
-  USD: { symbol: '$', rate: 1.08, threshold: 90 }
+  USD: { symbol: '$', rate: 1.0, threshold: 90 },
+  GBP: { symbol: '£', rate: 0.79, threshold: 70 }
 };
 
-let currentCurrency = 'EUR';
+let currentCurrency = 'USD';
 let currentLang = 'en';
 let activeCoupon = null; // { code: 'CELADON15', type: 'percent', value: 0.15 } or { code: 'CELADON20', type: 'fixedEUR', value: 20 }
 
