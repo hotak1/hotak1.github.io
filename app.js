@@ -364,127 +364,127 @@ const I18N = {
   }
 };
 
-// 12 Curated Masterpieces of Imperial Chinese Celadon
+// 12 Curated Masterpieces of Imperial Chinese Celadon (Authentic Open-Access Museum Photography)
 const PRODUCTS = [
   {
     id: 1,
-    name: "Song Longquan Plum-Green Celadon Phoenix-Ear Vase (Lot N° 01)",
+    name: "Pair of Southern Song Longquan Celadon Cong-Shaped Vases (Lot N° 01)",
     category: "vases",
-    basePriceEUR: 240.00,
+    basePriceEUR: 320.00,
     rating: 5.0,
     reviews: 84,
-    image: "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=700&auto=format&fit=crop&q=80",
-    tag: "Longquan Plum Green"
+    image: "https://openaccess-cdn.clevelandart.org/1957.46/1957.46_web.jpg",
+    tag: "Longquan Cong Vases"
   },
   {
     id: 2,
-    name: "Song Dynasty Longquan Celadon Lotus Petal Gaiwan & Tasting Cups",
-    category: "teaware",
-    basePriceEUR: 125.00,
-    rating: 4.9,
-    reviews: 68,
-    image: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?w=700&auto=format&fit=crop&q=80",
-    tag: "Imperial Teaware"
+    name: "Song Dynasty Ru-Kiln Sky-Blue Glaze Brush Washer (官窯天青筆洗)",
+    category: "scholars",
+    basePriceEUR: 240.00,
+    rating: 5.0,
+    reviews: 92,
+    image: "https://openaccess-cdn.clevelandart.org/1957.40/1957.40_web.jpg",
+    tag: "Ru Kiln Sky-Blue"
   },
   {
     id: 3,
-    name: "Song Ru-Kiln Sky-Blue Ice Crackle Ceremonial Pitcher & 6 Cups",
+    name: "Southern Song Longquan Celadon Carved Lotus Petal Tea Bowl (蓮瓣茶盞)",
     category: "teaware",
-    basePriceEUR: 165.00,
-    rating: 5.0,
-    reviews: 92,
-    image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700&auto=format&fit=crop&q=80",
-    tag: "Ru Kiln Sky Blue"
+    basePriceEUR: 145.00,
+    rating: 4.9,
+    reviews: 78,
+    image: "https://openaccess-cdn.clevelandart.org/2020.181/2020.181_web.jpg",
+    tag: "Carved Lotus Bowl"
   },
   {
     id: 4,
-    name: "Southern Song Ge-Kiln Iron Wire & Gold Thread Celadon Bowl",
-    category: "scholars",
-    basePriceEUR: 195.00,
+    name: "Southern Song Imperial Celadon Wine Pot & Ceremonial Ewer (青瓷執壺)",
+    category: "teaware",
+    basePriceEUR: 280.00,
     rating: 4.9,
-    reviews: 53,
-    image: "https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?w=700&auto=format&fit=crop&q=80",
-    tag: "Ge Kiln Crackle"
+    reviews: 63,
+    image: "https://openaccess-cdn.clevelandart.org/1930.325/1930.325_web.jpg",
+    tag: "Song Celadon Ewer"
   },
   {
     id: 5,
-    name: "Imperial Longquan Celadon Three-Footed Tripod Incense Censer",
-    category: "incense",
-    basePriceEUR: 145.00,
-    rating: 4.9,
-    reviews: 47,
-    image: "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=700&auto=format&fit=crop&q=80",
-    tag: "Imperial Censer"
+    name: "Song Guan-Kiln Moon-White & Jade-Green Glazed Basin (官窯青瓷洗)",
+    category: "scholars",
+    basePriceEUR: 260.00,
+    rating: 5.0,
+    reviews: 51,
+    image: "https://openaccess-cdn.clevelandart.org/1957.48/1957.48_web.jpg",
+    tag: "Guan Kiln Basin"
   },
   {
     id: 6,
-    name: "Northern Song Yaozhou Kiln Olive-Green Olive Celadon Ewer",
-    category: "vases",
-    basePriceEUR: 280.00,
+    name: "Northern Celadon Ware Yaozhou Kiln Carved Floral Saucer (耀州青瓷碟)",
+    category: "teaware",
+    basePriceEUR: 115.00,
     rating: 4.8,
-    reviews: 36,
-    image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=700&auto=format&fit=crop&q=80",
+    reviews: 46,
+    image: "https://openaccess-cdn.clevelandart.org/1930.311/1930.311_web.jpg",
     tag: "Yaozhou Olive Celadon"
   },
   {
     id: 7,
-    name: "Song Guan-Kiln Moon-White Celadon Brush Washer (Scholar's Studio)",
+    name: "Imperial Longquan Celadon Plate with Relief Imperial Dragon (雲龍紋青瓷盤)",
     category: "scholars",
-    basePriceEUR: 210.00,
-    rating: 5.0,
-    reviews: 31,
-    image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=700&auto=format&fit=crop&q=80",
-    tag: "Guan Kiln Moon White"
+    basePriceEUR: 230.00,
+    rating: 4.9,
+    reviews: 39,
+    image: "https://openaccess-cdn.clevelandart.org/1961.92/1961.92_web.jpg",
+    tag: "Relief Dragon Plate"
   },
   {
     id: 8,
-    name: "Hetian Celadon Nephrite Jade Hand-Carved Tea Tasting Bowl",
+    name: "Northern Celadon Ware Deep Conical Tea Bowl with Foliate Rim (花口茶碗)",
     category: "teaware",
-    basePriceEUR: 320.00,
-    rating: 5.0,
-    reviews: 42,
-    image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700&auto=format&fit=crop&q=80",
-    tag: "Imperial Jade"
+    basePriceEUR: 135.00,
+    rating: 4.9,
+    reviews: 57,
+    image: "https://openaccess-cdn.clevelandart.org/1956.697/1956.697_web.jpg",
+    tag: "Northern Celadon Bowl"
   },
   {
     id: 9,
-    name: "Song Longquan Kinuta Celadon Cong-Shaped Ritual Vase",
+    name: "Imperial Porcelain Amphora Dragon-Handle Celadon Vase (雙龍耳青瓷尊)",
     category: "vases",
-    basePriceEUR: 310.00,
-    rating: 4.9,
-    reviews: 29,
-    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700&auto=format&fit=crop&q=80",
-    tag: "Ritual Cong Vase"
+    basePriceEUR: 350.00,
+    rating: 5.0,
+    reviews: 33,
+    image: "https://openaccess-cdn.clevelandart.org/1944.190/1944.190_web.jpg",
+    tag: "Imperial Amphora"
   },
   {
     id: 10,
-    name: "Celadon Glazed Lotus Leaf Incense Plate with Wild Sandalwood",
+    name: "Song Celadon Ewer with Lion-Shaped Spout & Scrollwork (獅首青瓷壺)",
     category: "incense",
-    basePriceEUR: 85.00,
+    basePriceEUR: 195.00,
     rating: 4.8,
-    reviews: 58,
-    image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700&auto=format&fit=crop&q=80",
-    tag: "Lotus Burner"
+    reviews: 42,
+    image: "https://openaccess-cdn.clevelandart.org/1948.220/1948.220_web.jpg",
+    tag: "Lion Spout Celadon"
   },
   {
     id: 11,
-    name: "Song Longquan Double-Fish Celadon Basin (Historical Kiln Replica)",
+    name: "Southern Song Longquan Celadon Incised Scroll Dish (卷草紋青瓷碟)",
     category: "scholars",
-    basePriceEUR: 175.00,
+    basePriceEUR: 120.00,
     rating: 4.9,
-    reviews: 64,
-    image: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=700&auto=format&fit=crop&q=80",
-    tag: "Double-Fish Basin"
+    reviews: 65,
+    image: "https://openaccess-cdn.clevelandart.org/1921.644/1921.644_web.jpg",
+    tag: "Incised Celadon Dish"
   },
   {
     id: 12,
-    name: "Song Yue Kiln Secret-Color (Mise) Celadon Teacup & Saucer Set",
+    name: "Southern Song Jade-Glazed Celadon Spouted Ritual Bowl (匜式青瓷流盞)",
     category: "teaware",
-    basePriceEUR: 155.00,
+    basePriceEUR: 160.00,
     rating: 5.0,
-    reviews: 51,
-    image: "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=700&auto=format&fit=crop&q=80",
-    tag: "Secret-Color Mise"
+    reviews: 38,
+    image: "https://openaccess-cdn.clevelandart.org/1985.109/1985.109_web.jpg",
+    tag: "Spouted Celadon Bowl"
   }
 ];
 
