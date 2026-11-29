@@ -1,6 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" rx="18" fill="#0f1115"/>
-  <rect x="6" y="6" width="88" height="88" rx="14" fill="none" stroke="#c8a96a" stroke-width="2.5"/>
-  <path d="M28 26 V74 M72 26 V74 M28 50 H72" stroke="#c8a96a" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="50" cy="24" r="4" fill="#e5c888"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e0a3"/>
+      <stop offset="45%" stop-color="#c8a96a"/>
+      <stop offset="100%" stop-color="#8f6b29"/>
+    </linearGradient>
+    <linearGradient id="darkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181d22"/>
+      <stop offset="100%" stop-color="#0c0f12"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Luxury Crest Frame -->
+  <rect width="120" height="120" rx="22" fill="url(#darkBg)"/>
+  <rect x="6" y="6" width="108" height="108" rx="17" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="11" y="11" width="98" height="98" rx="13" fill="none" stroke="url(#goldGrad)" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.7"/>
+  <!-- Top & Bottom Diamond Filigree -->
+  <polygon points="60,15 63.5,20 60,25 56.5,20" fill="url(#goldGrad)"/>
+  <polygon points="60,95 63.5,100 60,105 56.5,100" fill="url(#goldGrad)"/>
+  <!-- Interlocking Haute Couture CC Monogram -->
+  <!-- Left C -->
+  <path d="M 62,38 A 23,23 0 1,0 62,82" fill="none" stroke="url(#goldGrad)" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Right Interlocking C -->
+  <path d="M 88,43 A 23,23 0 1,1 58,82" fill="none" stroke="url(#goldGrad)" stroke-width="6.5" stroke-linecap="round" opacity="0.92"/>
+  <path d="M 88,43 A 23,23 0 1,0 88,77" fill="none" stroke="url(#goldGrad)" stroke-width="6.5" stroke-linecap="round"/>
 </svg>

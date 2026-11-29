@@ -181,18 +181,19 @@ body {
 }
 
 .logo-kanji {
-  background: var(--cinnabar);
-  color: #ffffff;
+  background: linear-gradient(135deg, #1b2026 0%, #0d1013 100%);
+  color: var(--gold);
   font-family: var(--font-serif);
   font-size: 1.15rem;
   font-weight: 700;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 4px;
-  box-shadow: 0 2px 8px rgba(184, 56, 44, 0.35);
+  border-radius: 9px;
+  border: 1.5px solid rgba(197, 160, 89, 0.75);
+  box-shadow: 0 4px 14px rgba(17, 21, 24, 0.25), inset 0 0 8px rgba(197, 160, 89, 0.18);
 }
 
 .brand-name {

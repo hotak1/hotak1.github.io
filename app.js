@@ -1,8 +1,9 @@
-// MAISON HOTAK1 - European Luxury Gallery Engine (EUR / GBP / CHF / USD & EN / FR / NL / DE)
+// CASA CELADON - European Luxury Oriental Heritage Gallery (Official Portal: hotak1.com)
+// Exclusively accepting PayPal & Stripe
 
 const SITE_CONFIG = {
-  brandName: "MAISON HOTAK1",
-  logoEmblem: "HTK",
+  brandName: "CASA CELADON",
+  logoEmblem: "CC",
   faviconPath: "favicon.svg",
   heroImage: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=800&auto=format&fit=crop&q=80",
   freeShippingThresholdEUR: 80
@@ -17,12 +18,12 @@ const CURRENCY_RATES = {
 
 let currentCurrency = 'EUR';
 let currentLang = 'en';
-let activeCoupon = null; // { code: 'HOTAK15', type: 'percent', value: 0.15 } or { code: 'HOTAK20', type: 'fixedEUR', value: 20 }
+let activeCoupon = null; // { code: 'CELADON15', type: 'percent', value: 0.15 } or { code: 'CELADON20', type: 'fixedEUR', value: 20 }
 
-// European Quad-Language Dictionary (EN, FR, NL, DE) - No Chinese
+// European Quad-Language Dictionary (EN, FR, NL, DE)
 const I18N = {
   en: {
-    mkt_urgency_text: "Autumn European Exhibition: 15% Collector Privilege with code <strong>[HOTAK15]</strong> ends in:",
+    mkt_urgency_text: "Autumn European Exhibition: 15% Collector Privilege with code <strong>[CELADON15]</strong> ends in:",
     mkt_claimed_text: "4 private invitations remaining today",
     brand_tagline: "PARIS · BRUSSELS · AMSTERDAM",
     nav_home: "Atelier",
@@ -33,7 +34,7 @@ const I18N = {
     search_placeholder: "Search teaware, celadon, silk, incense...",
     hero_badge: "HAUTE ARTISANAT & PROVENANCE CERTIFIED",
     hero_title: "Fine Eastern Antiquities, <br><span class=\"gradient-gold\">Curated for European Interiors</span>",
-    hero_desc: "Maison HOTAK1 bridges historical imperial kilns and contemporary European living. Discover certified Yixing stoneware, Song Dynasty celadon, couture mulberry silks, and rare botanical incense—delivered duty-paid to Brussels, Paris, Amsterdam, Berlin, and London.",
+    hero_desc: "Casa Celadon bridges historical imperial kilns and contemporary European living. Discover certified Yixing stoneware, Song Dynasty celadon, couture mulberry silks, and rare botanical incense—delivered duty-paid to Brussels, Paris, Amsterdam, Berlin, and London.",
     hero_cta_explore: "Explore the Collection →",
     hero_cta_origin: "Provenance & Authenticity",
     hero_badge_1_title: "Priority EU Air Express",
@@ -56,7 +57,7 @@ const I18N = {
     trust_3_desc: "All European VAT and import duties are settled at checkout. Direct doorstep delivery with zero surcharges.",
     trust_4_title: "EU Food-Safe & Pure",
     trust_4_desc: "Lead-free mineral glazes compliant with European safety standards, pure mulberry silk, and wild botanicals.",
-    pay_strip_title: "Encrypted European Banking & Instant Checkout:",
+    pay_strip_title: "Guaranteed Encrypted Checkout Exclusively via:",
     catalog_sub: "AUTUMN / WINTER EXHIBITION",
     catalog_title: "Curated Objects of Quiet Luxury",
     catalog_desc: "Each work is selected for architectural harmony within refined European homes and studios.",
@@ -66,10 +67,10 @@ const I18N = {
     tab_incense: "Botanical Incense & Bronzes",
     tab_calligraphy: "Scholar's Cabinet",
     lm_badge: "PRIVATE COLLECTOR INVITATION",
-    lm_title: "Join the Maison HOTAK1 Salon & Receive a €20 Acquisition Privilege",
+    lm_title: "Join the Casa Celadon Salon & Receive a €20 Acquisition Privilege",
     lm_desc: "Receive private previews of seasonal kiln openings, provenance dossiers, and priority invitations to our European pop-up exhibitions.",
     lm_btn: "Receive €20 Privilege",
-    lm_privacy: "🔒 GDPR Compliant. Private privilege code dispatched immediately.",
+    lm_privacy: "🔒 GDPR Compliant. Private privilege code [CELADON20] dispatched immediately.",
     story_sub: "L'ART DE VIVRE",
     story_title: "The Architecture of Stillness: <br>Slow Rituals for Modern Europe",
     story_desc: "From the historic townhouses of Antwerp and Brussels to Parisian apartments, European collectors are embracing the meditative tactile beauty of raw mineral stoneware, celadon glazes, and pure botanical agarwood.",
@@ -79,16 +80,18 @@ const I18N = {
     reviews_sub: "PATRON TESTIMONIALS",
     reviews_title: "Acclaimed by Collectors Across Europe",
     faq_sub: "CLIENT CONCIERGE",
-    faq_title: "European Delivery, IOSS Customs & Banking",
+    faq_title: "European Delivery, IOSS Customs & Payment Security",
+    faq_q3: "Which payment methods are accepted?",
+    faq_a3: "For maximum buyer security, we exclusively process transactions via <strong>PayPal</strong> (with full European Buyer Protection) and <strong>Stripe</strong> (supporting Visa, Mastercard, American Express, and Apple Pay with 3D-Secure encryption).",
     cart_title: "Your Private Selection",
     cart_empty: "Your acquisition portfolio is currently empty.",
     btn_discover: "Explore the Catalogue",
     cart_subtotal: "Subtotal (Incl. EU VAT)",
-    coupon_ph: "Privilege code (e.g. HOTAK15)",
+    coupon_ph: "Privilege code (e.g. CELADON15)",
     btn_apply: "Apply",
     btn_checkout: "Proceed to Encrypted Checkout",
     btn_clear_cart: "Clear Portfolio",
-    checkout_modal_title: "Private Acquisition Checkout · Maison HOTAK1",
+    checkout_modal_title: "Private Acquisition Checkout · Casa Celadon",
     checkout_summary_title: "Acquisition Summary",
     checkout_total_label: "Total (All EU Taxes Included):",
     checkout_tax_note: "✓ EU IOSS VAT & Customs pre-cleared. Zero fees upon delivery.",
@@ -98,14 +101,14 @@ const I18N = {
     form_country: "European Country / Destination",
     form_postcode: "Postal Code & City",
     form_address: "Street Address & Number",
-    checkout_pay_method_title: "Select European Payment Method",
+    checkout_pay_method_title: "Select Payment Gateway (PayPal or Stripe)",
     btn_confirm_order: "Complete Acquisition",
     btn_add_to_cart: "+ Acquire Piece",
     announcement_free_ship: "🇪🇺 <strong>Complimentary DHL Express Delivery Unlocked</strong> across Europe!",
     announcement_add_more: "🇪🇺 Add <strong>{diff}</strong> more for Complimentary DHL Express across Europe"
   },
   fr: {
-    mkt_urgency_text: "Salon d'Automne Europe : -15% Privilège Collectionneur avec le code <strong>[HOTAK15]</strong> :",
+    mkt_urgency_text: "Salon d'Automne Europe : -15% Privilège Collectionneur avec le code <strong>[CELADON15]</strong> :",
     mkt_claimed_text: "4 invitations privées restantes aujourd'hui",
     brand_tagline: "PARIS · BRUXELLES · AMSTERDAM",
     nav_home: "L'Atelier",
@@ -116,7 +119,7 @@ const I18N = {
     search_placeholder: "Rechercher théière, céladon, soie, encens...",
     hero_badge: "HAUT ARTISANAT & PROVENANCE CERTIFIÉE",
     hero_title: "Haute Antiquité d'Orient, <br><span class=\"gradient-gold\">Curatée pour les Intérieurs Européens</span>",
-    hero_desc: "Maison HOTAK1 relie les fours impériaux historiques à l'art de vivre européen. Découvrez nos grès Yixing certifiés, céladons Song, soies de mûrier et encens botaniques—livrés toutes taxes comprises à Bruxelles, Paris, Amsterdam et Genève.",
+    hero_desc: "Casa Celadon relie les fours impériaux historiques à l'art de vivre européen. Découvrez nos grès Yixing certifiés, céladons Song, soies de mûrier et encens botaniques—livrés toutes taxes comprises à Bruxelles, Paris, Amsterdam et Genève.",
     hero_cta_explore: "Explorer la Collection →",
     hero_cta_origin: "Garantie d'Authenticité",
     hero_badge_1_title: "Express Aérien UE",
@@ -139,7 +142,7 @@ const I18N = {
     trust_3_desc: "TVA européenne réglée à la commande. Livraison directe sans frais postaux surprises.",
     trust_4_title: "Matériaux 100% Naturels",
     trust_4_desc: "Émaux minéraux sans plomb conformes aux normes UE, soie biologique et encens sauvage.",
-    pay_strip_title: "Paiement Bancaire Européen Sécurisé :",
+    pay_strip_title: "Paiement Crypté Exclusivement via PayPal & Stripe :",
     catalog_sub: "EXPOSITION AUTOMNE / HIVER",
     catalog_title: "Objets d'Art & Luxe Silencieux",
     catalog_desc: "Chaque pièce est sélectionnée pour son harmonie avec l'architecture intérieure européenne.",
@@ -149,10 +152,10 @@ const I18N = {
     tab_incense: "Encens & Bronzes",
     tab_calligraphy: "Cabinet de Lettré",
     lm_badge: "INVITATION SALON PRIVÉ",
-    lm_title: "Rejoignez le Cercle Maison HOTAK1 & Recevez 20 € de Privilège",
+    lm_title: "Rejoignez le Cercle Casa Celadon & Recevez 20 € de Privilège",
     lm_desc: "Accédez en avant-première aux ouvertures de fours, dossiers de provenance et expositions à Paris et Bruxelles.",
     lm_btn: "Recevoir 20 € de Privilège",
-    lm_privacy: "🔒 Conforme RGPD. Code privilège envoyé instantanément.",
+    lm_privacy: "🔒 Conforme RGPD. Code privilège [CELADON20] envoyé instantanément.",
     story_sub: "L'ART DE VIVRE",
     story_title: "L'Architecture du Calme : <br>Rituels Précieux pour l'Europe Moderne",
     story_desc: "Des hôtels particuliers de Bruxelles aux appartements haussmanniens de Paris, les collectionneurs européens adoptent la beauté tactile du grès minéral et du céladon.",
@@ -163,15 +166,17 @@ const I18N = {
     reviews_title: "Plébiscité par les Collectionneurs Européens",
     faq_sub: "CONCIERGERIE PRIVÉE",
     faq_title: "Livraison Europe, Douanes IOSS & Paiements",
+    faq_q3: "Quels modes de paiement acceptez-vous ?",
+    faq_a3: "Nous acceptons exclusivement <strong>PayPal</strong> (avec Protection des Achats) et <strong>Stripe</strong> (Cartes bancaires Visa, Mastercard, Amex et Apple Pay avec sécurité 3D-Secure).",
     cart_title: "Votre Sélection Privée",
     cart_empty: "Votre sélection d'acquisitions est actuellement vide.",
     btn_discover: "Découvrir le Catalogue",
     cart_subtotal: "Sous-total (TVA UE Incluse)",
-    coupon_ph: "Code privilège (ex. HOTAK15)",
+    coupon_ph: "Code privilège (ex. CELADON15)",
     btn_apply: "Appliquer",
     btn_checkout: "Passer au Paiement Sécurisé",
     btn_clear_cart: "Vider la Sélection",
-    checkout_modal_title: "Validation d'Acquisition · Maison HOTAK1",
+    checkout_modal_title: "Validation d'Acquisition · Casa Celadon",
     checkout_summary_title: "Résumé de la Commande",
     checkout_total_label: "Total (Toutes Taxes UE Incluses) :",
     checkout_tax_note: "✓ TVA UE IOSS et dédouanement inclus. Aucun frais à la réception.",
@@ -181,14 +186,14 @@ const I18N = {
     form_country: "Pays de Destination",
     form_postcode: "Code Postal & Ville",
     form_address: "Adresse & Numéro",
-    checkout_pay_method_title: "Mode de Paiement Européen",
+    checkout_pay_method_title: "Choisir PayPal ou Stripe",
     btn_confirm_order: "Confirmer l'Acquisition",
     btn_add_to_cart: "+ Acquérir l'Œuvre",
     announcement_free_ship: "🇪🇺 <strong>Livraison Express DHL Offerte</strong> débloquée pour l'Europe !",
     announcement_add_more: "🇪🇺 Ajoutez <strong>{diff}</strong> pour la livraison DHL Express Offerte"
   },
   nl: {
-    mkt_urgency_text: "Europese Herfstsalon: 15% Verzamelaarsvoordeel met code <strong>[HOTAK15]</strong> eindigt over:",
+    mkt_urgency_text: "Europese Herfstsalon: 15% Verzamelaarsvoordeel met code <strong>[CELADON15]</strong> eindigt over:",
     mkt_claimed_text: "Nog 4 privé-uitnodigingen beschikbaar vandaag",
     brand_tagline: "PARIJS · BRUSSEL · AMSTERDAM",
     nav_home: "Atelier",
@@ -199,7 +204,7 @@ const I18N = {
     search_placeholder: "Zoek theepot, celadon, zijde, wierook...",
     hero_badge: "AUTHENTIEK AMBACHT & HERKOMST GECERTIFICEERD",
     hero_title: "Verfijnde Oosterse Kunst, <br><span class=\"gradient-gold\">Gecureerd voor Europese Interieurs</span>",
-    hero_desc: "Maison HOTAK1 verbindt historische keramiekovens met hedendaags Europees wonen. Ontdek gecertificeerd Yixing aardewerk, Song celadon en pure moerbeizijde—volledig belastingvrij (IOSS) geleverd in Brussel, Antwerpen, Amsterdam en Rotterdam.",
+    hero_desc: "Casa Celadon verbindt historische keramiekovens met hedendaags Europees wonen. Ontdek gecertificeerd Yixing aardewerk, Song celadon en pure moerbeizijde—volledig belastingvrij (IOSS) geleverd in Brussel, Antwerpen, Amsterdam en Rotterdam.",
     hero_cta_explore: "Bekijk de Collectie →",
     hero_cta_origin: "Echtheidsgarantie",
     hero_badge_1_title: "EU Express Luchtvracht",
@@ -222,7 +227,7 @@ const I18N = {
     trust_3_desc: "Alle EU BTW is vooraf voldaan via IOSS. Geen extra kosten bij PostNL of bpost.",
     trust_4_title: "100% Zuivere Materialen",
     trust_4_desc: "Loodvrij mineraalglazuur volgens EU-normen, biologische zijde en wilde agarhout.",
-    pay_strip_title: "Veilig Europees Betalen met iDEAL & Bancontact:",
+    pay_strip_title: "Veilig Betalen uitsluitend via PayPal & Stripe:",
     catalog_sub: "HERFST / WINTER COLLECTIE",
     catalog_title: "Curated Objects of Quiet Luxury",
     catalog_desc: "Elk stuk is geselecteerd voor tijdloze harmonie in Belgische en Nederlandse interieurs.",
@@ -232,10 +237,10 @@ const I18N = {
     tab_incense: "Botanische Wierook & Brons",
     tab_calligraphy: "Geleerdenkabinet",
     lm_badge: "PRIVÉ SALON UITNODIGING",
-    lm_title: "Word Lid van Maison HOTAK1 & Ontvang €20 Welkomstvoordeel",
+    lm_title: "Word Lid van Casa Celadon & Ontvang €20 Welkomstvoordeel",
     lm_desc: "Ontvang als eerste toegang tot nieuwe oven-openingen en exclusieve collectiestukken.",
     lm_btn: "Claim €20 Voordeelcode",
-    lm_privacy: "🔒 AVG / GDPR-conform. Directe verzending per e-mail.",
+    lm_privacy: "🔒 AVG / GDPR-conform. Code [CELADON20] direct beschikbaar.",
     story_sub: "L'ART DE VIVRE",
     story_title: "De Architectuur van Stilte: <br>Rustgevende Rituelen voor Thuis",
     story_desc: "Van monumentale panden in Amsterdam en Antwerpen tot moderne lofts in Brussel: Europese fijnproevers waarderen de tactiele schoonheid van handgedraaid steengoed.",
@@ -246,15 +251,17 @@ const I18N = {
     reviews_title: "Geliefd bij Fijnproevers in België & Nederland",
     faq_sub: "KLANTENSERVICE",
     faq_title: "Verzending naar BE/NL, IOSS Douane & Betaling",
+    faq_q3: "Welke betaalmethoden worden geaccepteerd?",
+    faq_a3: "Voor maximale veiligheid accepteren wij uitsluitend <strong>PayPal</strong> en <strong>Stripe</strong> (Visa, Mastercard, American Express & Apple Pay).",
     cart_title: "Uw Privé Selectie",
     cart_empty: "Uw collectie-selectie is momenteel leeg.",
     btn_discover: "Collectie Bekijken",
     cart_subtotal: "Subtotaal (Incl. EU BTW)",
-    coupon_ph: "Voordeelcode (bijv. HOTAK15)",
+    coupon_ph: "Voordeelcode (bijv. CELADON15)",
     btn_apply: "Toepassen",
-    btn_checkout: "Veilig Afrekenen (iDEAL / Bancontact)",
+    btn_checkout: "Veilig Afrekenen (PayPal / Stripe)",
     btn_clear_cart: "Selectie Wissen",
-    checkout_modal_title: "Veilig Afrekenen · Maison HOTAK1 Europe",
+    checkout_modal_title: "Veilig Afrekenen · Casa Celadon",
     checkout_summary_title: "Overzicht van Uw Bestelling",
     checkout_total_label: "Totaalbedrag (Incl. EU BTW):",
     checkout_tax_note: "✓ EU BTW & Inklaring voldaan via IOSS. Geen kosten aan de deur.",
@@ -264,14 +271,14 @@ const I18N = {
     form_country: "Land van Bestemming",
     form_postcode: "Postcode & Plaats",
     form_address: "Straatnaam & Huisnummer",
-    checkout_pay_method_title: "Kies Uw Europese Betaalmethode",
+    checkout_pay_method_title: "Kies Betaalmethode (PayPal of Stripe)",
     btn_confirm_order: "Bestelling Voltooien",
     btn_add_to_cart: "+ Toevoegen aan Selectie",
     announcement_free_ship: "🇪🇺 <strong>Gratis DHL Express Verzending</strong> binnen Europa ontgrendeld!",
     announcement_add_more: "🇪🇺 Voeg nog <strong>{diff}</strong> toe voor Gratis DHL Express Verzending"
   },
   de: {
-    mkt_urgency_text: "Europäischer Herbstsalon: 15% Sammler-Privileg mit Code <strong>[HOTAK15]</strong> endet in:",
+    mkt_urgency_text: "Europäischer Herbstsalon: 15% Sammler-Privileg mit Code <strong>[CELADON15]</strong> endet in:",
     mkt_claimed_text: "Heute nur noch 4 private Einladungen verfügbar",
     brand_tagline: "PARIS · BRÜSSEL · AMSTERDAM",
     nav_home: "Atelier",
@@ -282,7 +289,7 @@ const I18N = {
     search_placeholder: "Teekanne, Seladon, Seide, Räucherwerk suchen...",
     hero_badge: "MEISTERHANDWERK & ZERTIFIZIERTE PROVENIENZ",
     hero_title: "Edle Östliche Kunstwerke, <br><span class=\"gradient-gold\">Kuratiert für Europäische Interieurs</span>",
-    hero_desc: "Maison HOTAK1 verbindet historische kaiserliche Brennöfen mit zeitgenössischer europäischer Wohnkultur. Entdecken Sie zertifiziertes Yixing-Steinzeug, Song-Seladon und Maulbeerseide – zollfrei (IOSS) geliefert nach Deutschland, Österreich, Belgien und in die Schweiz.",
+    hero_desc: "Casa Celadon verbindet historische kaiserliche Brennöfen mit zeitgenössischer europäischer Wohnkultur. Entdecken Sie zertifiziertes Yixing-Steinzeug, Song-Seladon und Maulbeerseide – zollfrei (IOSS) geliefert nach Deutschland, Österreich, Belgien und in die Schweiz.",
     hero_cta_explore: "Kollektion Entdecken →",
     hero_cta_origin: "Echtheitszertifikat",
     hero_badge_1_title: "EU-Luftfracht Express",
@@ -305,7 +312,7 @@ const I18N = {
     trust_3_desc: "Alle Einfuhrabgaben sind über IOSS abgegolten. Direktlieferung ohne Zollgebühren.",
     trust_4_title: "100% Reine Naturmaterialien",
     trust_4_desc: "Bleifreie Mineralglasuren nach EU-Norm, Bio-Maulbeerseide und wildes Adlerholz.",
-    pay_strip_title: "Sichere Europäische Zahlungsmethoden:",
+    pay_strip_title: "Sichere Zahlung exklusiv über PayPal & Stripe:",
     catalog_sub: "HERBST / WINTER AUSSTELLUNG",
     catalog_title: "Objekte Stiller Eleganz",
     catalog_desc: "Jedes Exponat wird für architektonische Harmonie in europäischen Wohnräumen ausgewählt.",
@@ -315,10 +322,10 @@ const I18N = {
     tab_incense: "Räucherwerk & Bronzen",
     tab_calligraphy: "Gelehrtenkabinett",
     lm_badge: "PRIVATE SAMMLER-EINLADUNG",
-    lm_title: "Treten Sie dem Maison HOTAK1 Salon bei & Erhalten Sie 20 € Privileg",
+    lm_title: "Treten Sie dem Casa Celadon Salon bei & Erhalten Sie 20 € Privileg",
     lm_desc: "Erhalten Sie Vorabzugang zu limitierten Ofenöffnungen und Provenienz-Dossiers.",
     lm_btn: "20 € Privileg Sichern",
-    lm_privacy: "🔒 DSGVO-konform. Sofortiger Versand per E-Mail.",
+    lm_privacy: "🔒 DSGVO-konform. Code [CELADON20] sofort verfügbar.",
     story_sub: "L'ART DE VIVRE",
     story_title: "Architektur der Stille: <br>Achtsame Rituale für Moderne Räume",
     story_desc: "Von Berliner Altbauwohnungen bis nach Zürich und Brüssel schätzen europäische Sammler die Haptik von unglasiertem Steinzeug und Seladon.",
@@ -328,16 +335,18 @@ const I18N = {
     reviews_sub: "SAMMLERSTIMMEN",
     reviews_title: "Geschätzt von Kunstkennern in Ganz Europa",
     faq_sub: "CONCIERGE-SERVICE",
-    faq_title: "EU-Versand, IOSS-Zoll & Zahlungsarten",
+    faq_title: "EU-Versand, IOSS-Zoll & Zahlungssicherheit",
+    faq_q3: "Welche Zahlungsmethoden werden akzeptiert?",
+    faq_a3: "Für höchste Sicherheit akzeptieren wir ausschließlich <strong>PayPal</strong> sowie <strong>Stripe</strong> (Visa, Mastercard, American Express & Apple Pay).",
     cart_title: "Ihre Private Auswahl",
     cart_empty: "Ihr Sammler-Portfolio ist derzeit leer.",
     btn_discover: "Katalog Entdecken",
     cart_subtotal: "Zwischensumme (Inkl. EU-MwSt.)",
-    coupon_ph: "Privileg-Code (z.B. HOTAK15)",
+    coupon_ph: "Privileg-Code (z.B. CELADON15)",
     btn_apply: "Einlösen",
-    btn_checkout: "Sicher zur Kasse (Klarna / PayPal)",
+    btn_checkout: "Sicher zur Kasse (PayPal / Stripe)",
     btn_clear_cart: "Auswahl Leeren",
-    checkout_modal_title: "Sammler-Kasse · Maison HOTAK1 Europe",
+    checkout_modal_title: "Sammler-Kasse · Casa Celadon",
     checkout_summary_title: "Bestellübersicht",
     checkout_total_label: "Gesamtbetrag (Inkl. MwSt.):",
     checkout_tax_note: "✓ EU-MwSt. & Zoll über IOSS beglichen. Keine Gebühren bei Zustellung.",
@@ -347,7 +356,7 @@ const I18N = {
     form_country: "Lieferland",
     form_postcode: "PLZ & Ort",
     form_address: "Straße & Hausnummer",
-    checkout_pay_method_title: "Europäische Zahlungsmethode Wählen",
+    checkout_pay_method_title: "Zahlungsmethode Wählen (PayPal oder Stripe)",
     btn_confirm_order: "Erwerb Abschließen",
     btn_add_to_cart: "+ Werk Erwerben",
     announcement_free_ship: "🇪🇺 <strong>Kostenloser DHL Express Versand</strong> nach Europa freigeschaltet!",
@@ -355,7 +364,7 @@ const I18N = {
   }
 };
 
-// 12 Curated Luxury Objects (Pure English/European Gallery Nomenclature)
+// 12 Curated Luxury Objects
 const PRODUCTS = [
   {
     id: 1,
@@ -489,7 +498,7 @@ const EU_BUYERS = [
   { name: "Matteo R.", city: "Zurich, Switzerland 🇨🇭", product: "Jingdezhen Cobalt Porcelain Vase", time: "22 minutes ago" }
 ];
 
-let cart = JSON.parse(localStorage.getItem('hotak1_euro_cart') || '[]');
+let cart = JSON.parse(localStorage.getItem('casa_celadon_cart') || '[]');
 
 // DOM Elements
 const productGrid = document.getElementById('productGrid');
@@ -655,7 +664,7 @@ function updateCartUI() {
     heroFeaturedPrice.textContent = formatPrice(PRODUCTS[0]?.basePriceEUR || 185.00);
   }
 
-  localStorage.setItem('hotak1_euro_cart', JSON.stringify(cart));
+  localStorage.setItem('casa_celadon_cart', JSON.stringify(cart));
 }
 
 window.addToCart = function(productId) {
@@ -865,18 +874,18 @@ document.addEventListener('DOMContentLoaded', () => {
   if (applyCouponBtn && couponInput) {
     applyCouponBtn.addEventListener('click', () => {
       const code = couponInput.value.trim().toUpperCase();
-      if (code === 'HOTAK15') {
-        activeCoupon = { code: 'HOTAK15', type: 'percent', value: 0.15 };
-        couponAppliedMsg.textContent = '✓ 15% Collector Privilege [HOTAK15] applied!';
+      if (code === 'CELADON15') {
+        activeCoupon = { code: 'CELADON15', type: 'percent', value: 0.15 };
+        couponAppliedMsg.textContent = '✓ 15% Collector Privilege [CELADON15] applied!';
         couponAppliedMsg.style.color = '#059669';
         updateCartUI();
-      } else if (code === 'HOTAK20') {
-        activeCoupon = { code: 'HOTAK20', type: 'fixedEUR', value: 20 };
-        couponAppliedMsg.textContent = '✓ €20 Salon Privilege [HOTAK20] applied!';
+      } else if (code === 'CELADON20') {
+        activeCoupon = { code: 'CELADON20', type: 'fixedEUR', value: 20 };
+        couponAppliedMsg.textContent = '✓ €20 Salon Privilege [CELADON20] applied!';
         couponAppliedMsg.style.color = '#059669';
         updateCartUI();
       } else {
-        couponAppliedMsg.textContent = 'Invalid privilege code. Try HOTAK15';
+        couponAppliedMsg.textContent = 'Invalid privilege code. Try CELADON15';
         couponAppliedMsg.style.color = '#dc2626';
       }
     });
@@ -887,9 +896,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (leadForm) {
     leadForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      activeCoupon = { code: 'HOTAK20', type: 'fixedEUR', value: 20 };
+      activeCoupon = { code: 'CELADON20', type: 'fixedEUR', value: 20 };
       updateCartUI();
-      showToast("Privilege Code [HOTAK20] (€20 OFF) unlocked & applied!");
+      showToast("Privilege Code [CELADON20] (€20 OFF) unlocked & applied!");
       leadForm.reset();
     });
   }
@@ -934,17 +943,14 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     closeCheckoutModal();
     const selectedPay = document.querySelector('input[name="payment"]:checked').value;
-    const orderRef = 'MAISON-EU-' + Math.floor(100000 + Math.random() * 900000);
+    const orderRef = 'CC-EU-' + Math.floor(100000 + Math.random() * 900000);
 
     const payLabels = {
-      bancontact: "Bancontact / Payconiq (Belgium)",
-      ideal: "iDEAL (Netherlands)",
-      klarna: "Klarna (3 Interest-Free Installments)",
-      paypal: "PayPal Express Europe",
-      card: "3D-Secure European Card / Apple Pay"
+      paypal: "PayPal Express",
+      stripe: "Stripe (3D-Secure Card / Apple Pay)"
     };
 
-    alert(`🏛️ Acquisition Confirmed — MAISON HOTAK1\n\nDossier Reference: ${orderRef}\nPayment Method: ${payLabels[selectedPay] || selectedPay}\n\nThank you for your acquisition. Your provenance certificate and DHL Express tracking number will be dispatched to your email shortly.\n\nEstimated European Delivery: 5–8 business days (IOSS Duty-Paid).`);
+    alert(`🏛️ Acquisition Confirmed — CASA CELADON\n\nDossier Reference: ${orderRef}\nPayment Gateway: ${payLabels[selectedPay] || selectedPay}\n\nThank you for your acquisition. Your provenance certificate and DHL Express tracking number will be dispatched to your email shortly.\n\nEstimated European Delivery: 5–8 business days (IOSS Duty-Paid).`);
 
     cart = [];
     activeCoupon = null;
