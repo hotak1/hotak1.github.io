@@ -1,27 +1,32 @@
-/* CASA CELADON - European Haute Antiquities & Oriental Heritage Theme */
+/* CASA CELADON - European Haute Antiquities & Oriental Celadon Heritage Theme */
 :root {
-  --primary-dark: #0f1316;
-  --surface-dark: #181d22;
-  --bg-sand: #fbf9f5;
+  --primary-dark: #0f1613;
+  --surface-dark: #16201b;
+  --bg-sand: #faf8f5;
   --bg-card: #ffffff;
   --gold: #c5a059;
   --gold-dark: #8c6a23;
   --gold-light: #f5eedf;
   --gold-border: rgba(197, 160, 89, 0.4);
   --gold-glow: rgba(197, 160, 89, 0.15);
-  --accent-noir: #222930;
-  --text-main: #141a1f;
-  --text-secondary: #2d3748;
-  --text-muted: #525d6b;
-  --text-light: #f3f4f6;
-  --border-subtle: #e8e2d5;
-  --border-dark: #2c353d;
+  --celadon-green: #2c5946;
+  --celadon-jade: #3b745d;
+  --celadon-light: #eef5f1;
+  --celadon-dark: #1a392b;
+  --seal-cinnabar: #b83324;
+  --accent-noir: #1d2521;
+  --text-main: #141c18;
+  --text-secondary: #2d3b34;
+  --text-muted: #566960;
+  --text-light: #f3f7f5;
+  --border-subtle: #e4ece7;
+  --border-dark: #293831;
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 18px;
-  --shadow-warm: 0 10px 30px -5px rgba(20, 25, 29, 0.07);
-  --shadow-lg: 0 20px 40px -10px rgba(15, 19, 22, 0.16);
-  --font-serif: 'Cinzel', 'Cormorant Garamond', serif;
+  --shadow-warm: 0 10px 30px -5px rgba(20, 29, 24, 0.07);
+  --shadow-lg: 0 20px 40px -10px rgba(15, 22, 19, 0.16);
+  --font-serif: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -53,10 +58,23 @@ body {
 /* 頂部通知條 (Clean Top Announcement) */
 .top-announcement {
   background: var(--primary-dark);
-  color: #f3f4f6;
+  color: #f3f7f5;
   font-size: 0.82rem;
   padding: 10px 0;
   border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+}
+
+.celadon-seal-tag {
+  display: inline-block;
+  background: var(--celadon-jade);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 3px;
+  letter-spacing: 1.5px;
+  margin-right: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .announcement-inner {
@@ -129,8 +147,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 84px;
-  padding: 12px 0;
+  min-height: 90px;
+  padding: 14px 0;
 }
 
 .logo {
@@ -148,12 +166,13 @@ body {
 
 .cc-luxury-emblem {
   background: transparent;
-  width: 42px;
-  height: 42px;
+  width: 48px;
+  height: 48px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  filter: drop-shadow(0 2px 6px rgba(15, 38, 29, 0.18));
   transition: transform 0.3s ease;
 }
 
@@ -165,29 +184,69 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  padding: 2px 0;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .brand-name {
   font-family: var(--font-serif);
   font-size: 1.55rem;
   font-weight: 800;
-  letter-spacing: 2.5px;
-  color: #0f1316;
+  letter-spacing: 2px;
   white-space: nowrap;
-  line-height: 1.15;
+  line-height: 1.35;
   margin: 0;
-  padding: 0;
+  padding: 2px 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.brand-prefix {
+  color: #1a2420;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.celadon-emphasis {
+  color: var(--celadon-green);
+  background: linear-gradient(135deg, #234c3b 0%, #366d56 50%, #1f4233 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.05);
+}
+
+.chinese-seal-badge {
+  display: inline-block;
+  background: var(--seal-cinnabar);
+  color: #ffffff;
+  font-family: var(--font-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 1px 3px rgba(184, 51, 36, 0.25);
+  line-height: 1.2;
 }
 
 .brand-tagline {
   display: block;
-  font-size: 0.62rem;
-  letter-spacing: 2px;
-  color: #6b7280;
+  font-size: 0.6rem;
+  letter-spacing: 1.8px;
+  color: #5d6e66;
   font-weight: 600;
   white-space: nowrap;
   margin-top: 3px;
-  line-height: 1.1;
+  line-height: 1.2;
 }
 
 .main-nav ul {
@@ -400,6 +459,13 @@ body {
   background: linear-gradient(135deg, #f7d692 0%, var(--gold) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+.gradient-celadon {
+  background: linear-gradient(135deg, #a8e0cb 0%, #68bda0 50%, #c5a059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
 }
 
 .hero-desc {
@@ -1890,22 +1956,37 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    overflow: visible;
+  }
+
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow: visible;
   }
 
   .brand-name {
-    font-size: clamp(1.1rem, 4.4vw, 1.35rem);
+    font-size: clamp(1.05rem, 4.2vw, 1.3rem);
     letter-spacing: 1.2px;
     white-space: nowrap;
-    line-height: 1.15;
+    line-height: 1.35;
     margin: 0;
+    padding: 2px 0;
+  }
+
+  .chinese-seal-badge {
+    font-size: 0.62rem;
+    padding: 1.5px 5px;
+    letter-spacing: 1.2px;
   }
 
   .brand-tagline {
     font-size: 0.52rem;
     letter-spacing: 0.8px;
     white-space: nowrap;
-    margin-top: 2px;
-    line-height: 1.1;
+    margin-top: 1px;
+    line-height: 1.2;
   }
 
   .search-box {
