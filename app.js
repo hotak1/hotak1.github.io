@@ -58,11 +58,12 @@ const I18N = {
     trust_4_title: "EU Food-Safe & Pure",
     trust_4_desc: "Lead-free mineral glazes compliant with European safety standards, pure mulberry silk, and wild botanicals.",
     pay_strip_title: "Guaranteed Encrypted Checkout Exclusively via:",
-    catalog_sub: "AUTUMN / WINTER EXHIBITION",
-    catalog_title: "Curated Objects of Quiet Luxury",
-    catalog_desc: "Each work is selected for architectural harmony within refined European homes and studios.",
-    tab_all: "All Acquisitions (12)",
-    tab_tea: "Ceremonial Tea & Stoneware",
+    catalog_sub: "IMPERIAL CELADON & ORIENTAL HERITAGE",
+    catalog_title: "Curated Song Celadon & Oriental Antiquities",
+    catalog_desc: "Selected from imperial kiln traditions for tactile beauty and architectural harmony within refined European homes.",
+    tab_all: "All Imperial Treasures (12)",
+    tab_celadon: "Song Celadon & Kilns",
+    tab_tea: "Zisha & Ceremonial Teaware",
     tab_silk: "Couture Mulberry Silk",
     tab_incense: "Botanical Incense & Bronzes",
     tab_calligraphy: "Scholar's Cabinet",
@@ -147,7 +148,8 @@ const I18N = {
     catalog_title: "Objets d'Art & Luxe Silencieux",
     catalog_desc: "Chaque pièce est sélectionnée pour son harmonie avec l'architecture intérieure européenne.",
     tab_all: "Toutes les Œuvres (12)",
-    tab_tea: "Céramiques & Art du Thé",
+    tab_celadon: "Céladon Impérial des Song",
+    tab_tea: "Grès Zisha & Cérémonie du Thé",
     tab_silk: "Haute Soie de Mûrier",
     tab_incense: "Encens & Bronzes",
     tab_calligraphy: "Cabinet de Lettré",
@@ -232,7 +234,8 @@ const I18N = {
     catalog_title: "Curated Objects of Quiet Luxury",
     catalog_desc: "Elk stuk is geselecteerd voor tijdloze harmonie in Belgische en Nederlandse interieurs.",
     tab_all: "Alle Kunstwerken (12)",
-    tab_tea: "Ceremoniële Thee & Keramiek",
+    tab_celadon: "Song Celadon & Ovens",
+    tab_tea: "Zisha & Ceremoniële Thee",
     tab_silk: "Pure Moerbeizijde",
     tab_incense: "Botanische Wierook & Brons",
     tab_calligraphy: "Geleerdenkabinet",
@@ -317,7 +320,8 @@ const I18N = {
     catalog_title: "Objekte Stiller Eleganz",
     catalog_desc: "Jedes Exponat wird für architektonische Harmonie in europäischen Wohnräumen ausgewählt.",
     tab_all: "Alle Exponate (12)",
-    tab_tea: "Teekultur & Feinkeramik",
+    tab_celadon: "Song Seladon & Brennöfen",
+    tab_tea: "Zisha & Teekultur",
     tab_silk: "Couture Maulbeerseide",
     tab_incense: "Räucherwerk & Bronzen",
     tab_calligraphy: "Gelehrtenkabinett",
@@ -374,27 +378,27 @@ const PRODUCTS = [
     rating: 4.9,
     reviews: 84,
     image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=700&auto=format&fit=crop&q=80",
-    tag: "Lot N° 01 · Masterpiece"
+    tag: "Zisha Stoneware"
   },
   {
     id: 2,
     name: "Song Dynasty Longquan Celadon Gaiwan & Tasting Cups Service",
-    category: "tea",
+    category: "celadon",
     basePriceEUR: 110.00,
-    rating: 4.8,
-    reviews: 62,
+    rating: 4.9,
+    reviews: 68,
     image: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?w=700&auto=format&fit=crop&q=80",
-    tag: "Plum-Green Glaze"
+    tag: "Plum-Green Celadon"
   },
   {
     id: 3,
-    name: "100% Raw Mulberry Silk Double-Sided Suzhou Embroidered Shawl",
-    category: "silk",
-    basePriceEUR: 145.00,
+    name: "Longquan Celadon Phoenix-Ear Vase (Song Imperial Kiln Tribute)",
+    category: "celadon",
+    basePriceEUR: 240.00,
     rating: 5.0,
-    reviews: 97,
-    image: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=700&auto=format&fit=crop&q=80",
-    tag: "Couture Silk"
+    reviews: 42,
+    image: "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=700&auto=format&fit=crop&q=80",
+    tag: "Imperial Kiln Celadon"
   },
   {
     id: 4,
@@ -408,13 +412,13 @@ const PRODUCTS = [
   },
   {
     id: 5,
-    name: "Jingdezhen Hand-Painted Cobalt Blue & White Porcelain Baluster Vase",
-    category: "tea",
-    basePriceEUR: 240.00,
+    name: "Song Ge-Kiln Iron Wire & Gold Thread Celadon Bowl",
+    category: "celadon",
+    basePriceEUR: 195.00,
     rating: 4.9,
     reviews: 38,
     image: "https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?w=700&auto=format&fit=crop&q=80",
-    tag: "Imperial Kiln"
+    tag: "Crackle Celadon"
   },
   {
     id: 6,
@@ -429,12 +433,12 @@ const PRODUCTS = [
   {
     id: 7,
     name: "Carved Hetian Nephrite Celadon-Jade Tasting Cup (With Certificate)",
-    category: "tea",
+    category: "celadon",
     basePriceEUR: 320.00,
     rating: 5.0,
     reviews: 29,
     image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700&auto=format&fit=crop&q=80",
-    tag: "Certified Nephrite"
+    tag: "Imperial Nephrite"
   },
   {
     id: 8,
@@ -468,23 +472,23 @@ const PRODUCTS = [
   },
   {
     id: 11,
-    name: "Hand-Spun Raw Mulberry Silk Pillowcase Pair (Champagne Ivory)",
+    name: "100% Raw Mulberry Silk Double-Sided Suzhou Embroidered Shawl",
     category: "silk",
-    basePriceEUR: 130.00,
-    rating: 4.9,
-    reviews: 73,
-    image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=700&auto=format&fit=crop&q=80",
-    tag: "22-Momme Silk"
+    basePriceEUR: 145.00,
+    rating: 5.0,
+    reviews: 97,
+    image: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=700&auto=format&fit=crop&q=80",
+    tag: "Couture Silk"
   },
   {
     id: 12,
     name: "Song Ru-Kiln Sky-Blue Crackle Glaze Ceremonial Tea Pitcher & 6 Cups",
-    category: "tea",
+    category: "celadon",
     basePriceEUR: 160.00,
     rating: 5.0,
     reviews: 35,
     image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=700&auto=format&fit=crop&q=80",
-    tag: "Ru-Kiln Glaze"
+    tag: "Ru-Kiln Celadon"
   }
 ];
 
