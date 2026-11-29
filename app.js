@@ -835,6 +835,22 @@ document.addEventListener('DOMContentLoaded', () => {
   closeCartBtn.addEventListener('click', closeCart);
   cartOverlay.addEventListener('click', closeCart);
 
+  // Mobile / iPad Menu Toggle
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const mainNav = document.querySelector('.main-nav');
+  if (mobileMenuBtn && mainNav) {
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenuBtn.classList.toggle('open');
+      mainNav.classList.toggle('mobile-open');
+    });
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenuBtn.classList.remove('open');
+        mainNav.classList.remove('mobile-open');
+      });
+    });
+  }
+
   clearCartBtn.addEventListener('click', () => {
     cart = [];
     updateCartUI();
