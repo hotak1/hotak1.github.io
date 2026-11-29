@@ -147,16 +147,18 @@ body {
 }
 
 .cc-luxury-emblem {
-  background: #0f1316;
-  width: 44px;
-  height: 44px;
+  background: transparent;
+  width: 42px;
+  height: 42px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
-  border: 1px solid rgba(197, 160, 89, 0.6);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
   flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.brand-link:hover .cc-luxury-emblem {
+  transform: scale(1.05);
 }
 
 .brand-title-wrap {
@@ -1874,15 +1876,14 @@ body {
   }
 
   .cc-luxury-emblem {
-    width: 38px;
-    height: 38px;
-    border-radius: 6px;
+    width: 36px;
+    height: 36px;
     flex-shrink: 0;
   }
 
   .cc-luxury-emblem svg {
-    width: 26px;
-    height: 26px;
+    width: 36px;
+    height: 36px;
   }
 
   .brand-title-wrap {
