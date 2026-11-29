@@ -199,28 +199,29 @@ body {
   font-weight: 800;
   letter-spacing: 2px;
   white-space: nowrap;
-  line-height: 1.35;
+  line-height: normal;
   margin: 0;
-  padding: 2px 0;
+  padding: 4px 0;
   display: inline-flex;
   align-items: baseline;
   gap: 6px;
+  overflow: visible;
 }
 
 .brand-prefix {
   color: #1a2420;
   font-weight: 700;
   letter-spacing: 2.5px;
+  display: inline-block;
+  line-height: normal;
 }
 
 .celadon-emphasis {
-  color: var(--celadon-green);
-  background: linear-gradient(135deg, #234c3b 0%, #366d56 50%, #1f4233 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #234c3b;
   font-weight: 900;
   letter-spacing: 3px;
-  text-shadow: 0 1px 1px rgba(0,0,0,0.05);
+  display: inline-block;
+  line-height: normal;
 }
 
 .chinese-seal-badge {
